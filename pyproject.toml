@@ -1,0 +1,21 @@
+[project]
+name = "learns-pandas"
+version = "0.1.0"
+description = "Pandas learning project: zero to data engineer"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.3",
+    "ruff>=0.15.14",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/W = pycodestyle, F = pyflakes, I = isort, UP = pyupgrade, N = pep8 naming
+select = ["E", "W", "F", "I", "UP", "N"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
